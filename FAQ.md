@@ -1,3 +1,6 @@
+[Discord]: https://discord.gg/W79Pbaw  
+[this question]: #how-do-i-set-up-the-ticket-system
+
 This page contains answers to common questions and issues the user might have.  
 If your question/issue isn't listed here, join our [Discord] and we can help you there.
 
