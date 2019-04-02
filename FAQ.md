@@ -4,6 +4,7 @@
 This page contains answers to common questions and issues the user might have.  
 If your question/issue isn't listed here, join our [Discord] and we can help you there.
 
+----
 > ### How do I set up the ticket-system?
 
 Supporto is slightly different in its Ticket-System than other bots.  
@@ -11,12 +12,14 @@ To set up and enable the system, first choose a channel where people should be a
 You then run `t_settings channel set #channel` where `#channel` is the channel you want to use.  
 You also have to make sure that the bot has permissions to manage channels, manage messages and manage roles.
 
+----
 > ### Can the tickets be in a different category?
 
 Yes, they can!  
 Use `t_settings category set <categoryID>` (replace `<categoryID>` with the ID of the category.) to set what category the tickets are stored in.  
 Make sure the bot has the required permissions in this category. Channels created through this will have the perms set in the category.
 
+----
 > ### The bot doesn't create a ticket
 
 There can be multiple reasons for that.
@@ -25,33 +28,40 @@ There can be multiple reasons for that.
 - The bot doesn't have the required permissions needed.
 - Your Discord reached the channel-limit. If that is the case then... wow...
 
+----
 > ### What exactly is the staff-role?
 
 The staff role is a role you can register through `t_settings role set <roleID>` to allow people closing tickets of others without to give them dangerous permissions like `manage server`.  
 
+----
 > ### How can I make tickets private?
 
 The best (and easiest) way to achieve that is by setting a category with the `t_settings category set` command and remove the `view text and voice channels` permission from `@everyone`.  
 The bot will use the permissions from that category when creating a channel in it.
 
+----
 > ### What are the ticket-limits?
 
 Default User: 1 ticket at a time.  
 A user with `manage server` permission: Unlimited.
 
+----
 > ### Can I change the default `ticket-X` name?
 
 Not directly. You can rename the channel after the creation, but there is no setting to change the default name used for the channel and there won't be any.
 
+----
 > ### Can I just delete the channel or would that cause issues?
 
 No. You can just delete it. The bot will register this and remove the ticket from its database.
 
+----
 > ### How can I disable that the bot sends DMs to me?
 
 If you're the server owner or have the required permissions: `t_settings dm off`  
 If you're a normal user: Either ask someone with the perms to change the settings or just disable receiving DMs from Server members on that particular Discord.
 
+----
 > ### Does the bot have a Log feature?
 
 Yes. You can set a channel to log certain ticket actions with `t_settings log set #channel`  
