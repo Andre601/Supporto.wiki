@@ -10,21 +10,27 @@ If you want to know the prefix, just mention the bot.
 Any additional permissions required for commands are listed under `Bot requires:` of the particular command.
 * `<arguments>` are required and `[arguments]` are optional.
 
-### Bot
-* [Help]
-* [Info]
-* [Invite]
-* [Stats]
+### [Bot](#category-bot)
+* [Help](#help)
+* [Info](#info)
+* [Invite](#invite)
+* [Stats](#stats)
 
+### [Guild](#category-guild)
+* [Guild](#guild-1)
+* [Roles](#roles)
 
+### [Tickets](#category-tickets)
+* [Add](#add)
+* [Remove](#remove)
+* [Settings](#settings)
 
-
+----
 ## Category: Bot
 Commands about the bot.
 
 ### Help
-> **Permission**: `None`  
-> **Bot requires**:  `None`
+> **Permission**: `None`
 >
 > **Aliases**:
 > * `Commands`
@@ -38,8 +44,7 @@ You can mention a command after `help` to get more info about a specific command
 
 ----
 ### Info
-> **Permission**: `None`  
-> **Bot requires**: `None`
+> **Permission**: `None`
 >
 > **Alias**:
 > * `Information`
@@ -50,8 +55,7 @@ Gives basic information about the bot.
 
 ----
 ### Invite
-> **Permission**: `None`  
-> **Bot requires**: `None`
+> **Permission**: `None`
 >
 > **Aliases**:
 > * `Links`
@@ -63,8 +67,7 @@ Gives links for inviting the bot or for the Discord.
 
 ----
 ### Stats
-> **Permission**: `None`  
-> **Bot requires**: `None`
+> **Permission**: `None`
 >
 > **Aliases**:
 > * `Stat`
@@ -79,8 +82,7 @@ Shows some statistics about the bot.
 Commands for stuff about the Guild (Discord) the bot is currently in.
 
 ### Guild
-> **Permission**: `None`  
-> **Bot requires**: `None`
+> **Permission**: `None`
 >
 > **Alias**:
 > * `Server`
@@ -91,8 +93,7 @@ Shows basic information about the Guild (Discord).
 
 ----
 ### Roles
-> **Permission**: `Manage Server*`  
-> **Bot requires**: `None`
+> **Permission**: `Manage Server*`
 >
 > **Aliases**:
 > * `Role`
@@ -110,8 +111,7 @@ Lists all roles on the Guild, including their IDs (Can be used for the [`t_add r
 Those commands can only used inside of ticket-channels.
 
 ### Add
-> **Permission**: `Manage Server*`  
-> **Bot requires**: `None`
+> **Permission**: `Manage Server*`
 >
 > **Aliases**: `None`
 >
@@ -125,8 +125,7 @@ Adds a Member or a Role to the ticket.
 
 ----
 ### Remove
-> **Permission**: `Manage Server*`  
-> **Bot requires**: ``
+> **Permission**: `Manage Server*`
 >
 > **Aliases**: `None`
 >
@@ -137,3 +136,41 @@ Adds a Member or a Role to the ticket.
 Removes a member or a role from the ticket.
 
 `*`The command also works for users that have a role, that is set as a staff-role.
+
+----
+### Settings
+> **Permission**: `Manage Server`
+>
+> **Alias**:
+> * `Options`
+>
+> **Arguments**:
+> * `category <set <categoryID>|reset>`
+> * `channel <set <#channel>|reset>`
+> * `dm <on|off>`
+> * `log <set <#channel>|reset>`
+> * `prefix <set <prefix>|reset>`
+> * `role <set <roleID>|reset>`
+
+Command for main settings of the bot.  
+Running the command without any arguments shows the current settings the bot has for the Guild.
+
+###### About the arguments:
+* `category`
+  * `set <category>`: Sets the category where tickets are created to provided one.
+  * `resets`: Resets (Removes) the category.
+* `channel`
+  * `set <#channel>`: Sets the ticket-channel to the mentioned one. People can crate tickets in it by typing a message.
+  * `reset`: Resets (Removes) the channel.
+* `dm`
+  * `on`: Enables sending the transcript of the channel after closing the ticket (Default).
+  * `off`: Disabling transcripts being send.
+* `log`
+  * `set <#channel>`: Sets the log channel to the mentioned one. This channel logs certain Ticket-actions.
+  * `reset`: Resets (Removes) the channel.
+* `prefix`
+  * `set <prefix>`: Sets the command prefix to the provided one.
+  * `reset`: Resets the prefix to the default one (`t_`).
+* `role`
+  * `set <roleID>`: Registers a Role as "Staff-Role". Staff-Roles allow users with it to perform certain commands and actions.
+  * `reset`: Reset (Remove) the Role.
