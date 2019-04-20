@@ -10,7 +10,7 @@ If your question/issue isn't listed here, join our [Discord] and we can help you
 Supporto is slightly different in its Ticket-System than other bots.  
 To set up and enable the system, first choose a channel where people should be able to create tickets in.  
 You then run `t_settings channel set #channel` where `#channel` is the channel you want to use.  
-You also have to make sure that the bot has permissions to manage channels, manage messages and manage roles.
+You also have to make sure that the bot has permissions to manage channels, messages and roles.
 
 ----
 > ### Can the tickets be in a different category?
