@@ -1,7 +1,9 @@
+[`t_settings prefix set <prefix>`]: #settings
+
 This page list all available commands available in the bot.
 
 ## Prefix
-The default prefix is `t_` and can be changed with the [prefix command].  
+The default prefix is `t_` and can be changed with [`t_settings prefix set <prefix>`].  
 If you want to know the prefix, just mention the bot.
 
 ## Other important notes
