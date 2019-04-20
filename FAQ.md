@@ -53,7 +53,7 @@ Not directly. You can rename the channel after the creation, but there is no set
 ----
 > ### Can I just delete the channel or would that cause issues?
 
-No. You can just delete it. The bot will register this and remove the ticket from its database.
+You can just delete it. The bot will notice the deletion and remove the channel from its database.
 
 ----
 > ### How can I disable that the bot sends DMs to me?
@@ -75,3 +75,20 @@ Current actions that are being logged are:
 
 There is no actual logging of the messages in the ticket.  
 The only thing where messages are logged is through the DM-transcript.
+
+----
+> ### How does the bot handle tickets?/What is stored in the database?
+
+As soon as a user sends a message in a ticket-channel does Supporto check, if this user already has a ticket opened.  
+If the user has, then Supporto will check if the user either has `manage server` permission or a staff-role.  
+If that isn't the case then Supporto will deny the creation of the ticket.  
+If the user has the permission or role, or he doesn't have a ticket open, Supporto will create a new channel, save the channel's ID and the authors ID to the database.  
+If the ticket is closed (or deleted), will Supporto remove the info from the database.
+
+Supporto won't log any messages nor other info than the above-mentioned one.
+
+----
+> ### What happens when a ticket-author leaves the Discord?
+
+When the author of a ticket leaves the Discord, while his/her ticket is still open, does Supporto send a message about that in the specific ticket(S).  
+When the user rejoins, will he/she be re-added to the ticket and a message about that will be sent in the ticket.
