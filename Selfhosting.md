@@ -1,3 +1,4 @@
+[Database.java]: https://github.com/Andre601/Supporto/blob/master/src/main/java/com/andre601/suggesto/utils/Database.java
 [Supporto#main (L42-L47)]: https://github.com/Andre601/Supporto/blob/master/src/main/java/com/andre601/suggesto/Supporto.java#L42-L47  
 [Supporto#getApi (L76-L78)]: https://github.com/Andre601/Supporto/blob/master/src/main/java/com/andre601/suggesto/Supporto.java#L76-L78  
 [MessageUtils#updatePresence (L46)]: https://github.com/Andre601/Supporto/blob/master/src/main/java/com/andre601/suggesto/utils/MessageUtil.java#L46
@@ -21,7 +22,7 @@ Before you can start hosting it, you have to make sure, that the following requi
 After you made sure you have set up everything listed in the [Requirements](#requirements), you can start making settings.
 
 ### RethinkDB
-In RethinkDB, you have to create a database called `suggesto` and tables with the names `guilds` (for general Guild-specific options), `tickets` (for ticket-information) and `stats` (for general statistics). You can of course chose own names for bot the database and the tables, but keep in mind that you have to update those names in the [Database.java] to prevent any possible errors.
+In RethinkDB, you have to create a database called `suggesto` and tables with the names `guilds` (for general Guild-specific options), `tickets` (for ticket information) and `stats` (for general statistics). You can, of course, chose own names for both the database and the tables, but keep in mind that you have to update those names in the [Database.java] to prevent any possible errors.
 
 An additional step you have to do is for the `stats` table.  
 You have to add an entry there. The easiest way is to enable a connection to your VPS (Tunneling) and connect to `localhost:8080` (default setting. Use a different port if you changed it.). In the now open Dashboard, head to the `Data Explorer` and run the following command in it:  
