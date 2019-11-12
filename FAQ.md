@@ -5,6 +5,12 @@ This page contains answers to common questions and issues the user might have.
 If your question/issue isn't listed here, join our [Discord] and we can help you there.
 
 ----
+> ### How do I change the prefix?
+
+Run `{p}settings prefix set <new prefix>` ({p} being the currently used prefix) to change it.  
+If you don't know what the current prefix is, mention the bot and it will tell you the prefix used in the Discord.
+
+----
 > ### How do I set up the ticket-system?
 
 Supporto is slightly different in its Ticket-System than other bots.  
